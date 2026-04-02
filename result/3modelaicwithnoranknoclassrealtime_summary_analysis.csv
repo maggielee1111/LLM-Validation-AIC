@@ -1,0 +1,90 @@
+drug_id,drug_name,disease_id,disease_name,Model,Total_Abstracts,Analyzed,Positive,Neutral,Negative,Human_Studies,Animal_in_vivo_Studies,In_vitro_Studies,Review_Studies,Computational_Studies,Not_specified_Studies
+20423,Aminobenzoic acid,99214,cardiomyopathy due to anthracyclines,RLR,4,4,0,3,1,2,0,1,1,0,0
+20613,Azosemide,99214,cardiomyopathy due to anthracyclines,RLR,24,24,0,22,2,19,1,0,4,0,0
+18314,Benzoic acid,99214,cardiomyopathy due to anthracyclines,RLR,37,37,0,33,4,2,22,12,1,0,0
+14019,Betamethasone,99214,cardiomyopathy due to anthracyclines,RLR,19,19,0,17,2,13,4,0,1,0,1
+20423,Aminobenzoic acid,99214,cardiomyopathy due to anthracyclines,RLR,4,4,0,3,1,2,0,1,1,0,0
+20613,Azosemide,99214,cardiomyopathy due to anthracyclines,RLR,24,24,0,22,2,19,1,0,4,0,0
+18314,Benzoic acid,99214,cardiomyopathy due to anthracyclines,RLR,37,37,0,33,4,2,22,12,1,0,0
+14019,Betamethasone,99214,cardiomyopathy due to anthracyclines,RLR,19,19,0,17,2,13,4,0,1,0,1
+15446,Bosentan,99214,cardiomyopathy due to anthracyclines,RLR,198,198,2,184,12,78,34,2,75,1,8
+15003,Cortisone acetate,99214,cardiomyopathy due to anthracyclines,RLR,3,3,0,3,0,3,0,0,0,0,0
+14320,Dexamethasone,99214,cardiomyopathy due to anthracyclines,RLR,200,200,7,176,17,124,34,6,24,6,6
+14200,Enalapril,99214,cardiomyopathy due to anthracyclines,RLR,200,200,7,191,2,103,33,1,41,9,13
+16698,Enalaprilat,99214,cardiomyopathy due to anthracyclines,RLR,57,57,1,55,1,29,13,3,12,0,0
+14028,Hydrocortisone,99214,cardiomyopathy due to anthracyclines,RLR,117,117,1,111,5,88,9,5,15,0,0
+20598,Ibopamine,99214,cardiomyopathy due to anthracyclines,RLR,12,12,0,9,3,4,0,1,7,0,0
+17221,Levosimendan,99214,cardiomyopathy due to anthracyclines,RLR,200,200,2,192,6,112,21,10,45,2,10
+14269,Methylprednisolone,99214,cardiomyopathy due to anthracyclines,RLR,200,200,3,191,6,179,10,0,7,0,4
+16330,N-Acetylglucosamine,99214,cardiomyopathy due to anthracyclines,RLR,71,71,1,68,2,7,36,8,14,2,4
+18790,N-Acetylmethionine,99214,cardiomyopathy due to anthracyclines,RLR,2,2,0,2,0,2,0,0,0,0,0
+14030,Prednisolone,99214,cardiomyopathy due to anthracyclines,RLR,200,200,1,191,8,176,12,0,9,1,2
+14024,Prednisone,99214,cardiomyopathy due to anthracyclines,RLR,200,200,2,193,5,162,6,1,25,1,5
+14196,Propranolol,99214,cardiomyopathy due to anthracyclines,RLR,200,200,2,196,2,95,60,16,20,1,8
+14023,Triamcinolone,99214,cardiomyopathy due to anthracyclines,RLR,8,8,0,8,0,4,1,0,3,0,0
+14108,Ubidecarenone,99214,cardiomyopathy due to anthracyclines,RLR,4,4,1,3,0,2,1,1,0,0,0
+15399,Acefylline,99214,cardiomyopathy due to anthracyclines,TxGNN,1,1,0,1,0,,,,,,
+16036,Acetylcysteine,99214,cardiomyopathy due to anthracyclines,CompGCN,128,128,11,113,4,,,,,,
+16219,Alprostadil,99214,cardiomyopathy due to anthracyclines,CompGCN,11,11,0,11,0,,,,,,
+14302,Amiodarone,99214,cardiomyopathy due to anthracyclines,CompGCN,200,200,0,185,15,,,,,,
+15160,Arformoterol,99214,cardiomyopathy due to anthracyclines,TxGNN,1,1,0,1,0,,,,,,
+14128,Ascorbic acid,99214,cardiomyopathy due to anthracyclines,CompGCN,64,64,6,56,2,,,,,,
+14783,Caffeine,99214,cardiomyopathy due to anthracyclines,CompGCN,59,59,0,49,10,,,,,,
+14956,Carbamazepine,99214,cardiomyopathy due to anthracyclines,CompGCN,6,6,0,6,0,,,,,,
+14653,Choline,99214,cardiomyopathy due to anthracyclines,CompGCN,36,36,0,36,0,,,,,,
+14991,Cilostazol,99214,cardiomyopathy due to anthracyclines,TxGNN,6,6,1,5,0,,,,,,
+14186,Cisplatin,99214,cardiomyopathy due to anthracyclines,CompGCN,40,40,0,31,9,,,,,,
+14686,Clomifene,99214,cardiomyopathy due to anthracyclines,CompGCN,1,1,0,1,0,,,,,,
+14934,Cyclosporine,99214,cardiomyopathy due to anthracyclines,CompGCN,167,167,3,161,3,,,,,,
+16281,Cysteine,99214,cardiomyopathy due to anthracyclines,CompGCN,200,200,3,197,0,,,,,,
+14780,Cytarabine,99214,cardiomyopathy due to anthracyclines,CompGCN,27,27,0,22,5,,,,,,
+14794,Dasatinib,99214,cardiomyopathy due to anthracyclines,CompGCN,11,11,1,10,0,,,,,,
+14320,Dexamethasone,99214,cardiomyopathy due to anthracyclines,CompGCN,115,115,1,103,11,,,,,,
+15840,Digoxin,99214,cardiomyopathy due to anthracyclines,CompGCN,200,200,2,188,10,,,,,,
+15263,Enasidenib,99214,cardiomyopathy due to anthracyclines,TxGNN,2,2,0,2,0,,,,,,
+16028,Eribulin,99214,cardiomyopathy due to anthracyclines,TxGNN,2,2,0,2,0,,,,,,
+14936,Erythromycin,99214,cardiomyopathy due to anthracyclines,CompGCN,5,5,0,5,0,,,,,,
+17537,Erythropoietin,99214,cardiomyopathy due to anthracyclines,CompGCN,68,68,7,59,2,,,,,,
+16347,Ferrous fumarate,99214,cardiomyopathy due to anthracyclines,CompGCN,1,1,0,1,0,,,,,,
+14272,Formoterol,99214,cardiomyopathy due to anthracyclines,TxGNN,1,1,0,1,0,,,,,,
+15180,Fusidic acid,99214,cardiomyopathy due to anthracyclines,CompGCN,1,1,0,1,0,,,,,,
+20263,Ganciclovir,99214,cardiomyopathy due to anthracyclines,CompGCN,9,9,0,9,0,,,,,,
+14591,Glycine,99214,cardiomyopathy due to anthracyclines,CompGCN,129,129,1,127,1,,,,,,
+15412,Histamine,99214,cardiomyopathy due to anthracyclines,CompGCN,16,16,0,16,0,,,,,,
+14276,Hydrochlorothiazide,99214,cardiomyopathy due to anthracyclines,CompGCN,11,11,0,11,0,,,,,,
+14207,Imatinib,99214,cardiomyopathy due to anthracyclines,CompGCN,25,25,0,18,7,,,,,,
+15288,Interferon alfa-2b,99214,cardiomyopathy due to anthracyclines,TxGNN,2,2,0,0,2,,,,,,
+15284,Interferon beta-1a,99214,cardiomyopathy due to anthracyclines,TxGNN,1,1,0,0,1,,,,,,
+15285,Interferon beta-1b,99214,cardiomyopathy due to anthracyclines,TxGNN,4,4,0,3,1,,,,,,
+15739,Ivosidenib,99214,cardiomyopathy due to anthracyclines,TxGNN,1,1,0,1,0,,,,,,
+14281,Ketoconazole,99214,cardiomyopathy due to anthracyclines,CompGCN,6,6,0,6,0,,,,,,
+15254,Levosalbutamol,99214,cardiomyopathy due to anthracyclines,TxGNN,15,15,0,12,3,,,,,,
+14060,Levothyroxine,99214,cardiomyopathy due to anthracyclines,CompGCN,167,167,0,159,8,,,,,,
+14940,Lidocaine,99214,cardiomyopathy due to anthracyclines,CompGCN,65,65,0,61,4,,,,,,
+14194,Methotrexate,99214,cardiomyopathy due to anthracyclines,CompGCN,57,57,0,54,3,,,,,,
+15018,Midostaurin,99214,cardiomyopathy due to anthracyclines,TxGNN,1,1,0,1,0,,,,,,
+14150,Morphine,99214,cardiomyopathy due to anthracyclines,CompGCN,22,22,0,22,0,,,,,,
+16352,Norepinephrine,99214,cardiomyopathy due to anthracyclines,TxGNN,200,200,0,189,11,,,,,,
+20457,Ozagrel,99214,cardiomyopathy due to anthracyclines,TxGNN,1,1,0,1,0,,,,,,
+14792,Paclitaxel,99214,cardiomyopathy due to anthracyclines,CompGCN,46,46,0,36,10,,,,,,
+15205,Pazopanib,99214,cardiomyopathy due to anthracyclines,CompGCN,8,8,0,1,7,,,,,,
+20239,Penicillamine,99214,cardiomyopathy due to anthracyclines,CompGCN,4,4,0,4,0,,,,,,
+14993,Phenobarbital,99214,cardiomyopathy due to anthracyclines,CompGCN,5,5,0,5,0,,,,,,
+14265,Phenprocoumon,99214,cardiomyopathy due to anthracyclines,TxGNN,3,3,0,2,1,,,,,,
+14141,Phenytoin,99214,cardiomyopathy due to anthracyclines,CompGCN,7,7,1,6,0,,,,,,
+17407,Pravastatin,99214,cardiomyopathy due to anthracyclines,CompGCN,8,8,0,7,1,,,,,,
+14667,Risedronic acid,99214,cardiomyopathy due to anthracyclines,CompGCN,1,1,0,1,0,,,,,,
+14184,Ritonavir,99214,cardiomyopathy due to anthracyclines,CompGCN,12,12,0,8,4,,,,,,
+14263,Salmeterol,99214,cardiomyopathy due to anthracyclines,TxGNN,1,1,0,1,0,,,,,,
+14168,Spironolactone,99214,cardiomyopathy due to anthracyclines,CompGCN,164,164,6,157,1,,,,,,
+14784,Theophylline,99214,cardiomyopathy due to anthracyclines,CompGCN,13,13,0,12,1,,,,,,
+14784,Theophylline,99214,cardiomyopathy due to anthracyclines,TxGNN,13,13,0,12,1,,,,,,
+14868,Thiotepa,99214,cardiomyopathy due to anthracyclines,CompGCN,2,2,0,2,0,,,,,,
+14399,Ticagrelor,99214,cardiomyopathy due to anthracyclines,TxGNN,13,13,0,13,0,,,,,,
+15586,Tranilast,99214,cardiomyopathy due to anthracyclines,TxGNN,16,16,1,15,0,,,,,,
+14229,Tretinoin,99214,cardiomyopathy due to anthracyclines,CompGCN,58,58,2,52,4,,,,,,
+17568,Tulobuterol,99214,cardiomyopathy due to anthracyclines,TxGNN,1,1,0,1,0,,,,,,
+14153,Valproic acid,99214,cardiomyopathy due to anthracyclines,CompGCN,28,28,0,23,5,,,,,,
+14974,Vardenafil,99214,cardiomyopathy due to anthracyclines,CompGCN,7,7,1,6,0,,,,,,
+14955,Vincristine,99214,cardiomyopathy due to anthracyclines,CompGCN,34,34,1,33,0,,,,,,
+14226,Zileuton,99214,cardiomyopathy due to anthracyclines,TxGNN,1,1,0,1,0,,,,,,

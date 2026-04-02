@@ -5,14 +5,13 @@ openai_api.txt
 
 # Data files (too large for GitHub — see data/README.md)
 *.xlsx
-*.csv
 *.tsv
 data/*.xlsx
 data/*.csv
-results/*.csv
-results/*.xlsx
 hfad_top100_analysis/
-result/
+
+# Keep result/ CSV files tracked
+!result/*.csv
 
 # Python
 __pycache__/
