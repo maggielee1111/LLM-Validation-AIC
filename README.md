@@ -2,17 +2,17 @@
 
 This repository implements the **LLM-guided PubMed abstract analysis pipeline** for validating drug repurposing candidates predicted by knowledge graph reasoning models for **Anthracycline-Induced Cardiomyopathy (AIC)**.
 
-> **Note:** This repository contains the analysis for the **Hetionet (RLR/LearnPrime)** model predictions only. The CompGCN and TxGNN model analyses were conducted in separate repositories following the same pipeline logic and settings.
+> **Note:** This repository contains the analysis for the **Hetionet (RLR)** model predictions only. The CompGCN and TxGNN model analyses were conducted in separate repositories following the same pipeline logic and settings.
 
 ## Paper
 
-*Uncovering Cross-System Therapeutics for Anthracycline-Induced Cardiomyopathy via LLM-Guided Knowledge Graph Reasoning*
+*From Computational Prediction to In Vivo Experimental Validation: A Translational AI Pipeline for Anthracycline-Induced Cardiotoxicity*
 
 <!-- Update with your publication link and DOI when available -->
 
 ## Overview
 
-The pipeline takes top-ranked drug candidates from a knowledge graph drug repurposing model, searches PubMed for evidence of drug-disease associations, then uses a large language model (GPT-4.1) to classify each abstract as supporting (Positive), neutral (Neutral), or contradicting (Negative) the predicted therapeutic relationship. It also classifies each study type (Human, Animal in vivo, In vitro, Review, Computational) and validates candidates against ClinicalTrials.gov.
+The pipeline takes top-ranked drug candidates from a knowledge graph drug repurposing model, searches PubMed for evidence of drug-disease associations, then uses a large language model (GPT-4.1) to classify each abstract as thearapeutic (Positive), neutral (Neutral), or contradicting (Negative) the predicted therapeutic relationship. It also classifies each study type (Human, Animal in vivo, In vitro, Review, Computational) and validates candidates against ClinicalTrials.gov.
 
 ## Pipeline Steps
 
@@ -90,7 +90,6 @@ Input data files are not included due to size. See [`data/README.md`](data/READM
 
 **Target diseases:**
 - Disease ID 99214: Cardiomyopathy due to anthracyclines
-- Disease ID 99367: Doxorubicin-induced cardiomyopathy
 
 ## Classification Criteria
 
@@ -122,9 +121,27 @@ MIT License
 ## Citation
 
 ```bibtex
-@article{li2025uncovering,
-  title={Uncovering Cross-System Therapeutics for Anthracycline-Induced Cardiomyopathy via LLM-Guided Knowledge Graph Reasoning},
-  author={Li, Manqi and others},
-  year={2025}
+@article{li2026bridging,
+  author  = {Li, M. and Niu, S. and Xu, Y. and others},
+  title   = {Bridging the computational-experimental gap: leveraging large language model to prioritize {A}lzheimer’s therapeutics based on comparison of learning models},
+  journal = {Circulation Research},
+  year    = {2021},
+  volume  = {129},
+  number  = {8},
+  pages   = {e166--e182},
+  doi     = {10.1161/CIRCRESAHA.121.319104}
 }
+  
+@article{wang2021atg7,
+  title={atg7-Based Autophagy Activation Reverses Doxorubicin-Induced Cardiotoxicity},
+  author={Wang, Yong and Lu, Xiaoguang and Wang, Xiaoping and Qiu, Qi and Zhu, Ping and Ma, Lin and Ma, Xiao and Herrmann, Joerg and Lin, Xueying and Wang, Wei and Xu, Xiaolei},
+  journal={Circulation Research},
+  volume={129},
+  number={8},
+  pages={e166--e182},
+  year={2021},
+  publisher={American Heart Association},
+  doi={10.1161/CIRCRESAHA.121.319104}
+}
+
 ```
